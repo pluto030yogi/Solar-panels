@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6e0c8;
+    color: #123D2A;
+    
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    min-height: 90px;
+    width: 100%;
+    background-color: #F7F4E8;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 15px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    font-size: 48px;
+    color: #F8B900;
+}
+
+.logo h1 {
+    font-size: 30px;
+    color: #123D2A;
+}
+
+.logo h1 span {
+    color: #E9AD00;
+}
+
+.logo p {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #123D2A;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #E9AD00;
+}
+
+.quote-btn {
+    background-color: #FFC400;
+    color: #123D2A;
+    text-decoration: none;
+
+    padding: 14px 24px;
+    border-radius: 30px;
+
+    font-weight: bold;
+}
+.about{
+    height: 430px;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(5, 40, 24, 0.95),
+        rgba(5, 40, 24, 0.35),
+        transparent
+    ),
+    url("https://cdn.pixabay.com/photo/2015/03/30/19/30/home-699978_1280.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 50px 8%;
+}
+.about-content{
+    color: white;
+}
+.about-content h2{
+    font-size: 52px;
+    line-height: 1.0;
+    font-weight: 900;
+}
+.about-content span{
+    color: rgb(34, 215, 103);
+}
+.about-content p{
+    font-size: 20px;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+.hero-buttons{
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+.primary-btn{
+    text-decoration: none;
+    padding: 15px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+.primary-btn{
+    background-color: transparent;
+     border: 2px solid white;
+     color: lightcyan;
+}
+.hero-buttons a:hover{
+    color: #F8B900;
+}
+
+/*.info{
+    height: 380px;
+    background:black
+}
+.info{
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+.about-info{
+    flex: 1;
+
+    background-color: #F7F4E8;
+
+    padding: 35px 25px;
+
+    border-radius: 20px;
+
+    transition: 0.3s;
+    width: 100px;
+}
+.about-info a:hover{
+     transform: translateY(-8px);
+}
+.about-info span{
+    font-size: 45px;
+}
+.about-info h3{
+    margin: 15px 0;
+    font-size: 23px;
+}
+.about-info p{
+     line-height: 1.7;
+ }*/
+
+ .mission-section {
+    background-color: #EAECD8;
+    padding: 65px 7%;
+    text-align: center;}
+    .our-section{
+    background-image:  url("https://pixabay.com/videos/download/x-259949_medium.mp4");
+}
+
+.mission-heading h4 {
+    color: #17643A;
+    margin-bottom: 15px;
+}
+
+.mission-heading h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.mission-heading p {
+    max-width: 650px;
+    margin: auto;
+
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+.mission-container {
+    display: flex;
+    gap: 25px;
+
+    margin-top: 40px;
+}
+
+.mission-card {
+    flex: 1;
+
+    background-color: #F7F4E8;
+
+    padding: 35px 25px;
+
+    border-radius: 20px;
+
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+}
+
+.mission-card span {
+    font-size: 45px;
+}
+
+.mission-card h3 {
+    margin: 15px 0;
+    font-size: 23px;
+}
+
+.mission-card p {
+    line-height: 1.7;
+}
+
+footer {
+    background-color: #052F1C;
+    color: white;
+
+    padding: 25px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-logo h2 span {
+    color: #FFC400;
+}
+
+.footer-logo p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #FFC400;
+}
+
+.copyright {
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .about {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .services {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 400px;
+        padding: 30px 6%;
+    }
+
+    .hero-content h2 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .service-container {
+        flex-direction: column;
+    }
+
+    .product-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .product-card img {
+        height: 180px;
+    }
+
+    .why {
+        border-left: none;
+        border-top: 2px solid #E9AD00;
+        padding: 20px 0 0;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

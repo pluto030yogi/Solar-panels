@@ -1,0 +1,529 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090B1A;
+    color: #F5F3FF;
+    overflow-x: hidden;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #090B1A;
+}
+
+.logo {
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+.logo span,
+footer span {
+    color: #FF8A3D;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #B7B5D3;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #FF8A3D;
+}
+
+.nav-button {
+    padding: 12px 22px;
+    border: 1px solid #FF8A3D;
+    border-radius: 30px;
+    color: #FF8A3D;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: #FF8A3D;
+    color: #090B1A;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 40px;
+
+    background:
+        radial-gradient(
+            circle at 75% 45%,
+            #30205B 0%,
+            #17152F 35%,
+            #090B1A 75%
+        );
+}
+
+.hero-content {
+    max-width: 600px;
+    z-index: 2;
+}
+
+.top-text {
+    color: #FF8A3D;
+    letter-spacing: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 75px);
+    line-height: 1.12;
+    margin: 30px 0;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: #FF8A3D;
+}
+
+.description {
+    color: #B7B5D3;
+    line-height: 1.9;
+    max-width: 500px;
+    margin-bottom: 35px;
+}
+
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 16px 25px;
+    border-radius: 40px;
+
+    background: linear-gradient(
+        120deg,
+        #FF8A3D,
+        #FFBE55
+    );
+
+    color: #090B1A;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.4s;
+}
+
+.explore-btn:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 35px #FF8A3D60;
+}
+
+.explore-btn span {
+    font-size: 20px;
+}
+
+
+/* HERO STATS */
+
+.hero-bottom {
+    display: flex;
+    gap: 45px;
+    margin-top: 70px;
+}
+
+.hero-bottom h3 {
+    color: #FF8A3D;
+    font-size: 25px;
+}
+
+.hero-bottom p {
+    color: #B7B5D3;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+
+/* 3D HERO VISUAL */
+
+.hero-visual {
+    position: relative;
+    width: 48%;
+    height: 480px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    perspective: 1000px;
+}
+
+.solar-object {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+
+    animation: solarFloat 5s ease-in-out infinite;
+    background-image: url("https://i.pinimg.com/736x/13/76/03/13760318a364f63453d710c91b07c96c.jpg");
+    height: 450px;
+    background-size: cover;
+    background-position: center;
+}
+
+.solar-object img {
+    width: 100%;
+    object-fit: contain;
+
+    filter: drop-shadow(
+        0 25px 40px #FF8A3D35
+    );
+}
+
+@keyframes solarFloat {
+    0%, 100% {
+        transform: translateY(0) rotateY(-12deg) rotateX(5deg);
+    }
+
+    50% {
+        transform: translateY(-22px) rotateY(12deg) rotateX(-5deg);
+    }
+}
+
+
+/* ORBIT EFFECT */
+
+.orbit {
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    border: 1px solid #A78BFA35;
+    border-radius: 50%;
+}
+
+.orbit-one {
+    animation: rotateOrbit 15s linear infinite;
+}
+
+.orbit-two {
+    width: 450px;
+    height: 450px;
+    border-color: #FF8A3D25;
+    animation: rotateOrbit 20s linear infinite reverse;
+}
+
+@keyframes rotateOrbit {
+    from {
+        transform: rotate(0deg) rotateX(65deg);
+    }
+
+    to {
+        transform: rotate(360deg) rotateX(65deg);
+    }
+}
+
+
+/* FLOATING LABELS */
+
+.floating-card {
+    position: absolute;
+    z-index: 3;
+
+    padding: 15px 20px;
+    background: #22213C;
+
+    border: 1px solid #A78BFA60;
+    border-radius: 12px;
+
+    color: #F5F3FF;
+
+    box-shadow: 0 10px 30px #00000050;
+    animation: labelFloat 4s ease-in-out infinite;
+}
+
+.floating-card span {
+    color: #FF8A3D;
+    margin-right: 8px;
+}
+
+.card-one {
+    top: 15%;
+    right: 0;
+}
+
+.card-two {
+    bottom: 15%;
+    left: 0;
+    animation-delay: 1s;
+}
+
+@keyframes labelFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* LIGHT EFFECT */
+
+.light-ball {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+
+    background: #FF8A3D25;
+    filter: blur(70px);
+}
+
+
+/* SERVICES */
+
+.services {
+    padding: 110px 8%;
+    background: #111426;
+}
+
+.service-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.service-heading > p:first-child {
+    color: #FF8A3D;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.service-heading h2 {
+    font-size: 42px;
+    margin: 18px 0;
+}
+
+.service-heading h2 span {
+    color: #A78BFA;
+}
+
+.service-description {
+    color: #B7B5D3;
+}
+
+
+/* SERVICE CARDS */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    position: relative;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 20px;
+
+    transition: 0.5s;
+    transform-style: preserve-3d;
+}
+
+.service-card:hover {
+    transform:
+        perspective(1000px)
+        rotateY(5deg)
+        translateY(-12px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.service-card:hover img {
+    transform: scale(1.12);
+}
+
+.service-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        transparent,
+        #090B1AEE
+    );
+}
+
+.service-info {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    z-index: 2;
+}
+
+.service-info span {
+    color: #FF8A3D;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.service-info h3 {
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.service-info p {
+    color: #D0CEE0;
+    font-size: 14px;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 55px 20px;
+    background: #090B1A;
+}
+
+footer h2 {
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+footer p {
+    color: #B7B5D3;
+    margin: 15px 0 30px;
+}
+
+footer small {
+    color: #77758E;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-bottom {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    nav {
+        gap: 17px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .hero-bottom {
+        gap: 20px;
+    }
+
+    .hero-visual {
+        height: 350px;
+    }
+
+    .orbit {
+        width: 260px;
+        height: 260px;
+    }
+
+    .orbit-two {
+        width: 310px;
+        height: 310px;
+    }
+
+    .floating-card {
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-heading h2 {
+        font-size: 32px;
+    }
+
+}
+.images1{
+    background-image: url("https://www.mdpi.com/applsci/applsci-14-02088/article_deploy/html/images/applsci-14-02088-g004.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.images2{
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.7LUAgix28ckb1m2UFZRNPQAAAA?r=0&w=350&h=350&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-position: center;
+}
+
+.images3{
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.XOYnZoEY6_Ib64bYoSjESAHaLV?r=0&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-position: center;
+}

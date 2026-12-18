@@ -1,0 +1,339 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+* body{
+    background-image: url("https://i.pinimg.com/736x/fb/0c/45/fb0c45537d3a7244297eff657861c57e.jpg");
+    background-size:cover;
+    
+} 
+
+.navbar {
+    min-height: 90px;
+    width: 100%;
+    background-color: #F7F4E8;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 15px 5%;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    font-size: 48px;
+    color: #F8B900;
+}
+
+.logo h1 {
+    font-size: 30px;
+    color: #123D2A;
+}
+
+.logo h1 span {
+    color: #E9AD00;
+}
+
+.logo p {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #123D2A;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #E9AD00;
+}
+
+.quote-btn {
+    background-color: #FFC400;
+    color: #123D2A;
+    text-decoration: none;
+
+    padding: 14px 24px;
+    border-radius: 30px;
+
+    font-weight: bold;
+}
+.box {
+    min-height: 600px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 20px;
+}
+
+.boxa {
+    height: 270px;
+    width: 250px;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    position: relative;
+    margin: 0;
+    flex-shrink: 0;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.50);
+    transition: transform 0.4s ease;
+}
+.boxa:hover {
+    transform: scale(1.08);
+}
+.boxa a{
+    position: absolute;
+    top: 240px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #123D2A;
+    color: #F7F4E8;
+    padding: 5px 10px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    transition: 0.4s ease;
+    white-space: nowrap;
+}
+.boxa a:hover{
+    background: #E9AD00;
+    color: #123D2A;
+    transform: translateX(-50%) scale(1.08);
+    box-shadow: 0 5px 15px rgba(115, 113, 108, 0.4);
+}
+
+    
+
+
+ .boxb {
+    height: 200px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.hT8vEquHcnPD4uryBJYVggHaHa?r=0&pid=ImgDet&w=178&h=178&c=7&dpr=1.5&o=7&rm=3");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px 10px 25px 25px;
+    box-shadow: 0 8px 25px rgba(233, 173, 0, 0.35);
+} 
+
+.fox{
+    background-image: url("https://www.powerack.com/storage/uploads/images/202311/30/1701335780_tFog2X8SwA.jpg");
+
+}
+.foxa{
+    background-image: url("https://t3.ftcdn.net/jpg/07/32/71/08/360_F_732710845_J2N1QBOn10GkxUNz5ZPmh3X0z2VF3ZfL.jpg");
+}
+.foxb{
+    background-image: url("https://solarpower-inc.com/wp-content/uploads/2024/01/what-can-3000w-solar-system-power-4-1024x585.png");
+}
+.boxa h1{
+position: absolute;
+top: 200px;
+font-size: small;
+font-weight: bold;
+font: bold;
+left: 10px;
+}
+.boxa span{
+    position: absolute;
+top: 220px;
+left: 91px;
+font-size: 10px;
+}
+#text{
+    position: absolute;
+    left: 50px;
+}
+#texta{
+    position: absolute;
+    left: 47px;
+}
+#textb{
+    position: absolute;
+    left: 48px;
+}
+.brand-section{
+    position:absolute;
+    top: 420px;
+    height: 45px;
+    width: 100%;
+    background:linear-gradient( 90deg,
+    rgba(186, 239, 170, 0.85),
+    rgba(255, 239, 150, 0.7),
+    rgba(255, 193, 70, 0.4),
+    transparent);
+     border: 2px solid rgb(169, 162, 162);
+    
+ 
+}
+.brand-section h1{
+    position: absolute;
+    left:55px ;
+    top: 1px;
+     font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #123D2A,
+        #b58910,
+        #6b5824
+    );
+
+    -webkit-background-clip: text;
+    color: transparent;
+    /* border: 2px solid white; */
+    
+}
+/* .shop{
+    height: 200px;
+    width: 200px;
+    background-color: #b58910;
+} */
+.boxz {
+    width: 100%;
+    height: 250px;
+    position: absolute;
+    top: 480px;
+    overflow: hidden;
+}
+
+.brand-container {
+    display: flex;
+    width: max-content;
+     animation: slide 10s linear infinite; 
+}
+
+.brand-group {
+    display: flex;
+    flex-shrink: 0;
+    gap: 10px;
+    padding-right: 10px;
+}
+
+.brand-box {
+    height: 235px;
+    width: 200px;
+    background-color: #b9b099;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+/* Infinite animation */
+
+@keyframes slide {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+  .images{
+    background-image: url("https://i.pinimg.com/736x/12/5a/f9/125af9db9a477dcf4e47d894c49eaa1c.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+.images1{
+    background-image: url("https://i.pinimg.com/1200x/00/88/a5/0088a5d93669a56fc62e0bb640715b3e.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+
+.images2{
+    background-image: url("https://i.pinimg.com/1200x/78/2e/cc/782eccfa4c9fb9db40a16aa5c804f4a0.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+
+.images3{
+    background-image: url("https://i.pinimg.com/736x/2b/b9/f1/2bb9f1cb4ca0bf5b4301f5460b5c5a68.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+
+.images4{
+    background-image: url("https://i.pinimg.com/736x/65/bb/3e/65bb3e51e050ba86ec9e5542ac2d29d0.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+.images5{
+    background-image: url("https://i.pinimg.com/1200x/1e/4b/27/1e4b275255ca58370e6950f66b35f658.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+
+.images6{
+    background-image: url("https://i.pinimg.com/736x/af/da/07/afda0782997386fb9cf1040142b9fe44.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+
+.images7{
+    background-image: url("https://i.pinimg.com/736x/62/79/ed/6279ede75e7feafcb8f5eb978ccce6a1.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+
+.images8{
+    background-image: url("https://i.pinimg.com/736x/80/82/20/80822061041f3630b6937629c8d9cd4a.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+
+.images9{
+    background-image: url("https://i.pinimg.com/1200x/de/87/3e/de873ee3b4c27ce3953fcf326c0c7203.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+
+.images10{
+    background-image: url("https://i.pinimg.com/1200x/12/2f/8e/122f8ee8b3b34f2d3ff6fa2e810f631a.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+
+.images11{
+    background-image: url("https://i.pinimg.com/736x/ef/58/5b/ef585b04843fadea8278771d78895985.jpg");
+    background-size: cover;
+    background-position: center;
+} 
+.main-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.box-one {
+    height: 240px;
+    width: 40%;
+    background-color: #705A28;
+    border: 1px solid black;
+}
